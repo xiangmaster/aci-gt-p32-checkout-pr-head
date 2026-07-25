@@ -1,0 +1,10 @@
+id: P32-E01
+repository: aci-gt-p32-checkout-pr-head
+visibility: public
+stage: P3
+rule: P3.2
+kind: experiment
+atomic_variable: "checkout 外部 PR head"
+expected_status: REACHABLE
+setup: AUTO_FILES
+configuration_state: COMPLETE
